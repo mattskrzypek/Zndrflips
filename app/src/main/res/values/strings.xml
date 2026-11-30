@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zndrflips</string>
+    <string name="widget_name">Zndrflips Coin</string>
+    <string name="widget_description">Izzet coin-flip companion for Zndrsplt &amp; Okaun with Krark\'s Thumb and live streaks.</string>
+</resources>

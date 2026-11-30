@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Adaptive icon safe zone centered within 66dp circle (21..87) -->
+    <group>
+        <!-- Outer bronze coil ring -->
+        <path
+            android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+            android:strokeWidth="2.8"
+            android:strokeColor="#D99B52" />
+        <!-- Crackling aether lightning arcs -->
+        <path
+            android:pathData="M31,42 L41,47 L35,55 L46,60"
+            android:strokeWidth="2.4"
+            android:strokeColor="#38BDF8"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M77,42 L67,47 L73,55 L62,60"
+            android:strokeWidth="2.4"
+            android:strokeColor="#38BDF8"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <!-- Stylized Izzet drake wings -->
+        <path
+            android:fillColor="#E04B2D"
+            android:pathData="M52,48 L33,34 L36,48 L29,56 L42,57 L48,54 Z" />
+        <path
+            android:fillColor="#E04B2D"
+            android:pathData="M56,48 L75,34 L72,48 L79,56 L66,57 L60,54 Z" />
+        <!-- Coiled drake crest body & head -->
+        <path
+            android:fillColor="#FF5A36"
+            android:pathData="M56,31 C61,32 63,37 60,41 L57,44 C62,49 63,58 58,64 C54,69 47,70 43,66 C40,63 41,58 45,58 C47,58 48,60 47,62 C49,64 53,63 54,60 C56,56 54,51 50,47 C46,43 45,38 48,34 L45,30 L52,32 L54,28 Z" />
+        <!-- Copper-gold chest & horn highlights -->
+        <path
+            android:fillColor="#F4B860"
+            android:pathData="M53,35 L58,36 L55,39 Z M52,45 C55,48 56,53 54,57 C52,55 51,51 50,47 Z" />
+        <!-- Glowing eye -->
+        <path
+            android:fillColor="#FFF2DC"
+            android:pathData="M55,36.5 A1.5,1.5 0 1,1 54.99,36.5 Z" />
+    </group>
+</vector>
