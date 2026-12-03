@@ -16,3 +16,18 @@ captures/
 *.jks
 *.keystore
 *signing*.properties
+
+# Secrets, environment files, and private keys
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.local.json
+*.local.yaml
+*.local.yml
+*.local.toml
+credentials.json
+secrets/
+.secrets
